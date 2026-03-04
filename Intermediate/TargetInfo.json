@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "ProjectCPP",
+			"Path": "C:\\Users\\MyBook Hype AMD\\Documents\\Game\\ProjectCPP\\Source\\ProjectCPP.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "ProjectCPPEditor",
+			"Path": "C:\\Users\\MyBook Hype AMD\\Documents\\Game\\ProjectCPP\\Source\\ProjectCPPEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

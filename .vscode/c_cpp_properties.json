@@ -1,0 +1,14 @@
+{
+	"configurations": [
+		{
+			"name": "ProjectCPPEditor Editor Win64 Development (ProjectCPP)",
+			"intelliSenseMode": "msvc-x64",
+			"compileCommands": "C:\\Users\\MyBook Hype AMD\\Documents\\Game\\ProjectCPP\\.vscode\\compileCommands_ProjectCPP.json"
+		},
+		{
+			"name": "Win32",
+			"intelliSenseMode": "msvc-x64",
+			"compileCommands": "C:\\Users\\MyBook Hype AMD\\Documents\\Game\\ProjectCPP\\.vscode\\compileCommands_Default.json"
+		}
+	]
+}

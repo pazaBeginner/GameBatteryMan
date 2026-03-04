@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\ProjectCPP.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{88CCBAD8-C990-476F-BB08-D01FD0C21E9A}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\ProjectCPP.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\ProjectCPPEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.ignore" />
+    <None Include="..\..\ProjectCPP.code-workspace" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{4395C666-3484-4C3F-9D66-DED3CA283226}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\ProjectCPP">
+      <UniqueIdentifier>{D67222FB-6784-4D68-A929-4F4404D28A31}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\ProjectCPP\MyCharacter.cpp">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\ProjectCPP\MyCharacter.h">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\ProjectCPP\MyCharacter_GameModeBase.cpp">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\ProjectCPP\MyCharacter_GameModeBase.h">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\ProjectCPP\ProjectCPP.Build.cs">
+      <Filter>Source\ProjectCPP</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\ProjectCPP\ProjectCPP.cpp">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\ProjectCPP\ProjectCPP.h">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\ProjectCPP\ProjectCPPGameModeBase.cpp">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\ProjectCPP\ProjectCPPGameModeBase.h">
+      <Filter>Source\ProjectCPP</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

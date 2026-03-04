@@ -1,0 +1,17 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-ProjectCPP-0003.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\ProjectCPPEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\MyCharacter.cpp.obj"
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\ProjectCPP.cpp.obj"
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\ProjectCPPGameModeBase.cpp.obj"
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\MyCharacter.gen.cpp.obj"
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\ProjectCPP.init.gen.cpp.obj"
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\ProjectCPPGameModeBase.gen.cpp.obj"
+"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\Default.rc2.res"
+/OUT:"C:\Users\MyBook Hype AMD\Documents\Game\ProjectCPP\Intermediate\Build\Win64\UE4Editor\Development\ProjectCPP\UE4Editor-ProjectCPP-0003.lib"
